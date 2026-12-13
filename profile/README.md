@@ -3,7 +3,7 @@
 <table>
   <tr>
     <td width="180" valign="middle" align="center">
-      <img width="160" alt="Sabor Pinguim Mascot" src="./assets/avatar.jpg"/>
+      <img width="160" alt="Sabor Pinguim Mascot" src="./assets/avatar.svg"/>
     </td>
     <td valign="middle">
       <h3>Hi, we're Sabor Pinguim</h3>
@@ -41,15 +41,15 @@
 
 ## Technologies
 
-![TypeScript](https://img.shields.io/badge/TypeScript-5b21b6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-5b21b6?style=for-the-badge&logo=javascript&logoColor=white)
-![React](https://img.shields.io/badge/React-5b21b6?style=for-the-badge&logo=react&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-5b21b6?style=for-the-badge&logo=vite&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-5b21b6?style=for-the-badge&logo=threedotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-5b21b6?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-5b21b6?style=for-the-badge&logo=python&logoColor=white)
-![Ket](https://img.shields.io/badge/Ket_Quantum-5b21b6?style=for-the-badge&logoColor=white)
-![Vitest](https://img.shields.io/badge/Vitest-5b21b6?style=for-the-badge&logo=vitest&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-5b21b6?style=for-the-badge&logo=playwright&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-311457?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-311457?style=for-the-badge&logo=javascript&logoColor=white)
+![React](https://img.shields.io/badge/React-311457?style=for-the-badge&logo=react&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-311457?style=for-the-badge&logo=vite&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-311457?style=for-the-badge&logo=threedotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-311457?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-311457?style=for-the-badge&logo=python&logoColor=white)
+![Ket](https://img.shields.io/badge/Ket_Quantum-311457?style=for-the-badge&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-311457?style=for-the-badge&logo=vitest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-311457?style=for-the-badge&logo=playwright&logoColor=white)
 
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=5b21b6&height=120&section=footer"/>
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=311457&height=120&section=footer"/>

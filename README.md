@@ -12,7 +12,7 @@ Repositório especial da organização **[Sabor Pinguim](https://github.com/Sabo
     ├── README.md             # Perfil público exibido na home da organização
     └── assets/
         ├── banner.svg        # Banner principal do perfil
-        ├── avatar.jpg        # Mascote da organização
+        ├── avatar.svg        # Mascote da organização
         ├── medal-gold.svg    # Ícone de reconhecimento (ouro)
         └── medal-silver.svg  # Ícone de reconhecimento (prata)
 ```
